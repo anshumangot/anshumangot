@@ -12,3 +12,8 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anshuman-singh-269418356/)
 [![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/AnshumanGOT)
+
+---
+
+
+Email at: [4nshum4ns1ng7@gmail.com]
