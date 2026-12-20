@@ -1,5 +1,5 @@
 # 😎 About Me:
-🔭 Currently focused on software engineering, full-stack development, and blockchain fundamentals.<br>🤝 Interested in writing clean, maintainable code, problem-solving, and understanding core computer science concepts.<br>✨ Lately working with backend development, APIs, and decentralized technologies.<br>🛠️ Passionate about building practical software solutions and continuously improving engineering craft.
+🔭 Focused on software engineering, full-stack development, and blockchain fundamentals.<br>🤝 Interested in writing clean, maintainable code, problem-solving, and understanding core computer science concepts.<br>✨ Lately working with backend development, APIs, and decentralized technologies.<br>🛠️ Passionate about building practical software solutions and continuously improving engineering craft.
 
 ### Toolbox
 
@@ -16,4 +16,4 @@
 ---
 
 
-Email at: [4nshum4ns1ng7@gmail.com]
+Email at: [anshumansinghgot@gmail.com]
